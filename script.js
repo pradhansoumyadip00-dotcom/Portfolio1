@@ -4,7 +4,8 @@ const typed = new Typed('.multiple-text', {
         'Full-Stack Developer',
         'Web Developer',
         'Frontend Developer',
-        'Ethical Hacker'
+        'Ethical Hacker',
+        'AI & ML'
     ],
     typeSpeed: 100,
     backSpeed: 100,
